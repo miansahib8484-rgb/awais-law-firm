@@ -351,6 +351,38 @@ nav ul li a:hover::after{width:100%;}
 .related-searches.rs-inline{background:none;padding:34px 0 0;}
 @media(max-width:640px){.related-searches{padding:36px 5% 40px;}.related-searches.rs-inline{padding:28px 0 0;}}
 .breadcrumb{position:relative;color:rgba(255,255,255,.45);font-size:.78rem;margin-bottom:16px;}.breadcrumb a{color:rgba(255,255,255,.7);text-decoration:none;}.breadcrumb a:hover{text-decoration:underline;}@media(max-width:768px){.nav-btn{display:none;}}
+.footer-bottom .footer-legal{display:block;margin-top:10px;font-size:.78rem;}.footer-bottom .footer-legal a{color:rgba(255,255,255,.62);text-decoration:underline;text-underline-offset:3px;}.footer-bottom .footer-legal a:hover{opacity:1;}
+
+/* ---- sticky mobile contact bar, inline CTAs ---- */
+.m-cta-bar{display:none;}
+.inline-cta{background:var(--accent-dim);border:1px solid var(--accent-border);border-left:4px solid var(--accent);border-radius:10px;padding:18px 20px;margin:30px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.inline-cta p{margin:0;flex:1 1 240px;font-size:.95rem;line-height:1.55;color:#3f322e;}
+.inline-cta p strong{display:block;color:var(--primary);margin-bottom:2px;}
+.inline-cta-btns{display:flex;gap:10px;flex-wrap:wrap;}
+.inline-cta-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:6px;font-family:'Poppins',sans-serif;font-size:.88rem;font-weight:600;text-decoration:none;white-space:nowrap;border:1.5px solid transparent;}
+.inline-cta-btn.wa{background:var(--secondary);color:#fff;}
+.inline-cta-btn.call{background:#fff;color:var(--primary);border-color:var(--primary);}
+.cta-strip{padding:34px 8% 6px;}
+.cta-strip .inline-cta{margin:0 auto;max-width:1100px;}
+.mid-owner-card{margin:34px 0;max-width:520px;}
+@media(max-width:768px){
+.m-cta-bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:1000;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#1e1614;border-top:1px solid rgba(255,255,255,.1);box-shadow:0 -6px 20px rgba(0,0,0,.25);}
+.m-cta-bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:8px;font-family:'Poppins',sans-serif;font-size:.86rem;font-weight:600;text-decoration:none;}
+.m-cta-bar .m-cta-wa{background:#25D366;color:#1e1614;}
+.m-cta-bar .m-cta-call{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);}
+.float-wa,.float-call{display:none!important;}
+body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px));}
+.cta-strip{padding:26px 5% 0;}
+.inline-cta{flex-direction:column;align-items:stretch;padding:18px 16px;}
+.inline-cta p{flex:0 0 auto;}
+.inline-cta-btns{flex-direction:column;}
+.inline-cta-btn{width:100%;}
+}
+/* tablet-nav-fix */
+.seo-ctx{max-width:1000px;margin:0 auto;padding:56px 8% 12px;}.seo-ctx h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:0 0 16px;color:var(--primary);line-height:1.3;}.seo-ctx p{font-size:.95rem;line-height:1.85;margin:0 0 14px;color:#4a3c37;}@media(max-width:600px){.seo-ctx{padding:40px 5% 8px;}.seo-ctx h2{font-size:1.35rem;}}
+
+@media(min-width:769px) and (max-width:1000px){header{padding-left:4%;padding-right:4%;gap:18px;}nav ul{gap:16px;}nav ul li a{font-size:.82rem;white-space:nowrap;}.nav-btn{display:none;}.logo-main{font-size:1.3rem;}.logo-sub{font-size:.95rem;}}
+@media(min-width:769px) and (max-width:860px){header{gap:10px;}nav ul{gap:11px;}nav ul li a{font-size:.78rem;}.logo-main{font-size:1.15rem;}.logo-sub{font-size:.85rem;}}
 </style>
 <script type="application/ld+json">
 {
@@ -384,7 +416,7 @@ nav ul li a:hover::after{width:100%;}
       <li><a href="/contact">Contact Us</a></li>
     </ul>
   </nav>
-  <a href="https://wa.me/923211111262?text=Thank%20you%20for%20contacting%20Awais%20Law%20Associates.%0A%0AYour%20message%20has%20been%20received.%20Our%20office%20reviews%20inquiries%20and%20usually%20responds%20within%206–10%20hours.%20If%20your%20matter%20relates%20to%20any%20documents%20or%20legal%20papers,%20you%20may%20share%20them%20here%20for%20preliminary%20review.%0A%0AKindly%20also%20mention%20your%20city%20and%20provide%20a%20brief%20description%20of%20the%20legal%20issue%20so%20that%20we%20may%20understand%20the%20matter%20properly.%0A%0AWe%20will%20revert%20to%20you%20as%20soon%20as%20possible." target="_blank" class="nav-btn">
+  <a href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20Need%20a%20Lahore%20Lawyer%20Fast%3F%20Get%20In%20Touch%20Now%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener" class="nav-btn">
     <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     Consult Now
   </a>
@@ -399,12 +431,12 @@ nav ul li a:hover::after{width:100%;}
   <a href="/aboutus" onclick="document.getElementById('mobileMenu').classList.remove('open')">About The Firm</a>
   <a href="/blog" onclick="document.getElementById('mobileMenu').classList.remove('open')">Legal Insights</a>
   <a href="/contact" onclick="document.getElementById('mobileMenu').classList.remove('open')">Contact Us</a>
-  <a href="https://wa.me/923211111262?text=Thank%20you%20for%20contacting%20Awais%20Law%20Associates.%0A%0AYour%20message%20has%20been%20received.%20Our%20office%20reviews%20inquiries%20and%20usually%20responds%20within%206–10%20hours.%20If%20your%20matter%20relates%20to%20any%20documents%20or%20legal%20papers,%20you%20may%20share%20them%20here%20for%20preliminary%20review.%0A%0AKindly%20also%20mention%20your%20city%20and%20provide%20a%20brief%20description%20of%20the%20legal%20issue%20so%20that%20we%20may%20understand%20the%20matter%20properly.%0A%0AWe%20will%20revert%20to%20you%20as%20soon%20as%20possible." target="_blank" class="m-cta" onclick="document.getElementById('mobileMenu').classList.remove('open')">
+  <a href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20Need%20a%20Lahore%20Lawyer%20Fast%3F%20Get%20In%20Touch%20Now%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener" class="m-cta" onclick="document.getElementById('mobileMenu').classList.remove('open')">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     Consult Now
   </a>
 </div>
-<a class="float-wa" href="https://wa.me/923211111262?text=Thank%20you%20for%20contacting%20Awais%20Law%20Associates.%0A%0AYour%20message%20has%20been%20received.%20Our%20office%20reviews%20inquiries%20and%20usually%20responds%20within%206–10%20hours.%20If%20your%20matter%20relates%20to%20any%20documents%20or%20legal%20papers,%20you%20may%20share%20them%20here%20for%20preliminary%20review.%0A%0AKindly%20also%20mention%20your%20city%20and%20provide%20a%20brief%20description%20of%20the%20legal%20issue%20so%20that%20we%20may%20understand%20the%20matter%20properly.%0A%0AWe%20will%20revert%20to%20you%20as%20soon%20as%20possible." target="_blank" aria-label="Chat on WhatsApp">
+<a class="float-wa" href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20Need%20a%20Lahore%20Lawyer%20Fast%3F%20Get%20In%20Touch%20Now%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   <span class="float-label">Chat on WhatsApp</span>
 </a>
@@ -436,7 +468,7 @@ nav ul li a:hover::after{width:100%;}
     <div>
       <span class="qs-label">WhatsApp</span>
       <span class="qs-val">
-        <a href="https://wa.me/923211111262?text=Thank%20you%20for%20contacting%20Awais%20Law%20Associates.%0A%0AYour%20message%20has%20been%20received.%20Our%20office%20reviews%20inquiries%20and%20usually%20responds%20within%206–10%20hours.%20If%20your%20matter%20relates%20to%20any%20documents%20or%20legal%20papers,%20you%20may%20share%20them%20here%20for%20preliminary%20review.%0A%0AKindly%20also%20mention%20your%20city%20and%20provide%20a%20brief%20description%20of%20the%20legal%20issue%20so%20that%20we%20may%20understand%20the%20matter%20properly.%0A%0AWe%20will%20revert%20to%20you%20as%20soon%20as%20possible." target="_blank">
+        <a href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20Need%20a%20Lahore%20Lawyer%20Fast%3F%20Get%20In%20Touch%20Now%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener">
           0321-1111262
         </a>
       </span>
@@ -471,7 +503,7 @@ nav ul li a:hover::after{width:100%;}
     <div>
       <span class="qs-label">Email</span>
       <span class="qs-val">
-        <a href="mailto:aajoiya@gmail.com?subject=Legal%20Consultation%20Request&body=Hello%20Mr.%20Awais%2C%0A%0AI%20would%20like%20to%20enquire%20about%20your%20legal%20services.%0A%0ARegards%2C" target="_blank">
+        <a href="mailto:aajoiya@gmail.com?subject=Legal%20Consultation%20Request&body=Hello%20Mr.%20Awais%2C%0A%0AI%20would%20like%20to%20enquire%20about%20your%20legal%20services.%0A%0ARegards%2C" target="_blank" rel="noopener">
           aajoiya@gmail.com
         </a>
       </span>
@@ -572,9 +604,10 @@ nav ul li a:hover::after{width:100%;}
 </section>
 
 
+<section class="seo-ctx"><h2>Find a Lawyer in Lahore: How to Reach Us</h2><p>If you need to find a lawyer in Lahore, the quickest route is a WhatsApp message with two or three lines about your problem and a photo of any notice or court paper you have received. Finding a lawyer you can trust is easier when you can see how they respond, so we reply with a short, honest assessment instead of a sales pitch. People looking for a lawyer after a summons, a notice or a dispute over land often do not know whether they need a court case at all, and a first lawyer consultation is meant to answer exactly that. If you are seeking a lawyer for a matter in another city, tell us the court and we will say whether we can appear or whom you should approach.</p><p>Many clients search for a Lahore advocate contact number, a law firm near me or an advocate near me. Our phone number, WhatsApp, email and map are on this page, and the office is on Jail Road, Lahore. When you are ready to get a lawyer on board, send the papers and we will confirm the next step in writing.</p><p>If you are abroad or outside the city, you can arrange an online lawyer consultation by WhatsApp or phone. Legal help online works well for first advice, document review and planning; court appearances, filings and attestations are done in person. Legal advice online is general guidance, not a substitute for a lawyer reading your papers, and if you need a quick answer like a legal helpline would give because a deadline is close, say so in your first message and we will prioritise it.</p></section>
 <section class="related-searches" aria-labelledby="related-searches-h">
 <h2 id="related-searches-h">How Clients Find Us</h2>
-<div class="rs-tags"><a href="/practice-areas">Lawyers Near Me</a><a href="/practice-areas">Law Firms Near Me</a><a href="/contact">Legal Help in Lahore</a><a href="/contact">Legal Assistance Lahore</a><a href="/contact">Free Legal Consultation Lahore</a><a href="/contact">Legal Consultants in Lahore</a><a href="/contact">Legal Office in Lahore</a><a href="/contact">Law Office Jail Road Lahore</a><a href="/contact">Lawyer Near Services Hospital Lahore</a><a href="/practice-areas/family-law">Family Lawyers Near Me</a><a href="/practice-areas/family-law">Divorce Lawyers Near Me</a></div>
+<div class="rs-tags"><a href="/practice-areas">Lawyers Near Me</a><a href="/practice-areas">Law Firms Near Me</a><a href="/contact">Legal Help in Lahore</a><a href="/contact">Legal Assistance Lahore</a><a href="/contact">Free Legal Consultation Lahore</a><a href="/contact">Legal Consultants in Lahore</a><a href="/contact">Legal Office in Lahore</a><a href="/contact">Law Office Jail Road Lahore</a><a href="/contact">Lawyer Near Services Hospital Lahore</a><a href="/practice-areas/family-law">Family Lawyers Near Me</a><a href="/practice-areas/family-law">Divorce Lawyers Near Me</a><a href="/contact">Contact Lawyers</a><a href="/contact">Get Legal Advice Online</a><a href="/contact">Help Legal Services</a><a href="/contact">I Need a Lawyer</a><a href="/contact">Law Firm Close to Me</a><a href="/contact">Law Help</a><a href="/contact">Lawyer Advice</a><a href="/contact">Lawyer Advice Online</a><a href="/contact">Lawyer Assistance</a><a href="/contact">Lawyer Free Consultation</a><a href="/contact">Lawyer Help Online</a><a href="/contact">Lawyer Number</a><a href="/contact">Lawyer Online</a><a href="/contact">Lawyers Phone Number</a><a href="/contact">Legal Advice Attorney</a><a href="/contact">Legal Consultations</a><a href="/contact">Legal Firms Near Me</a><a href="/contact">Legal Services Online</a><a href="/contact">Online Attorney</a><a href="/contact">Online Attorney Services</a><a href="/contact">Pakistani Lawyer Near Me</a><a href="/contact">Attorney at Law Near Me</a><a href="/contact">Attorneys Near Me</a><a href="/contact">Lawyers and Attorneys Near Me</a><a href="/contact">Lawyers Close to Me</a><a href="/contact">Lawyers Closest to Me</a><a href="/contact">Lawyer Near by Me</a></div>
 </section>
 </main>
 <footer class="site-footer">
@@ -616,14 +649,14 @@ nav ul li a:hover::after{width:100%;}
     <div class="footer-col">
       <h3>Contact Info</h3>
       <p class="contact-line"><strong style="color:rgba(255,255,255,.7)">Address:</strong><br/>Suite No. 5, First Floor, Taj Arcade Opposite Services Hospital, 73 Jail Road Lahore, Pakistan</p>
-      <p class="contact-line"><strong style="color:rgba(255,255,255,.7)">WhatsApp:</strong> <a href="https://wa.me/923211111262?text=Thank%20you%20for%20contacting%20Awais%20Law%20Associates.%0A%0AYour%20message%20has%20been%20received.%20Our%20office%20reviews%20inquiries%20and%20usually%20responds%20within%206–10%20hours.%20If%20your%20matter%20relates%20to%20any%20documents%20or%20legal%20papers,%20you%20may%20share%20them%20here%20for%20preliminary%20review.%0A%0AKindly%20also%20mention%20your%20city%20and%20provide%20a%20brief%20description%20of%20the%20legal%20issue%20so%20that%20we%20may%20understand%20the%20matter%20properly.%0A%0AWe%20will%20revert%20to%20you%20as%20soon%20as%20possible." target="_blank">0321-1111262</a></p>
+      <p class="contact-line"><strong style="color:rgba(255,255,255,.7)">WhatsApp:</strong> <a href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20Need%20a%20Lahore%20Lawyer%20Fast%3F%20Get%20In%20Touch%20Now%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener">0321-1111262</a></p>
       <p class="contact-line"><strong style="color:rgba(255,255,255,.7)">Cell:</strong> <a href="tel:03211111262">0321-1111262</a></p>
       <p class="contact-line"><strong style="color:rgba(255,255,255,.7)">Tel:</strong> <a href="tel:04236285663">042-36285663</a></p>
       <p class="contact-line"><strong style="color:rgba(255,255,255,.7)">Email:</strong> <a href="mailto:aajoiya@gmail.com">aajoiya@gmail.com</a></p>
       <p class="contact-line"><strong style="color:rgba(255,255,255,.7)">Google:</strong> <a href="https://share.google/Tw3MmnYmGkmwF5Td5" target="_blank" rel="noopener">Awais Law Associates Advocates &amp; Consultants on Google</a></p>
     </div>
   </div>
-  <div class="footer-bottom">&copy; 2026 Awais Law Associates &nbsp;&middot;&nbsp; Legal Excellence Since 2005</div>
+  <div class="footer-bottom">&copy; 2026 Awais Law Associates &nbsp;&middot;&nbsp; Advocates &amp; Consultants, Lahore<span class="footer-legal"><a href="/privacy-policy">Privacy Policy</a> &middot; <a href="/disclaimer">Disclaimer</a> &middot; <a href="/terms">Terms of Use</a></span></div>
 </footer>
 
 <script>
@@ -636,7 +669,7 @@ function sendToWhatsApp(e) {
   const subject = document.getElementById('fsubject').value.trim();
   const message = document.getElementById('fmessage').value.trim();
 
-  let wa = `Thank you for contacting Awais Law Associates. Your message has been received. Our office reviews inquiries and usually responds within 6–10 hours. If your matter relates to any documents or legal papers, you may share them here for preliminary review. Kindly also mention your city and provide a brief description of the legal issue so that we may understand the matter properly. We will revert to you as soon as possible.\n\n`;
+  let wa = `Hello Awais Law Associates, I would like a confidential consultation.\n\n`;
   wa += `*Name:* ${name}\n`;
   if (email)   wa += `*Email:* ${email}\n`;
   if (phone)   wa += `*Phone:* +92${phone}\n`;
@@ -661,5 +694,6 @@ const obs = new IntersectionObserver((entries) => {
 document.querySelectorAll('.rv,.rv-left,.rv-right,.rv-scale').forEach(el => obs.observe(el));
 </script>
 
+<div class="m-cta-bar" role="complementary" aria-label="Contact Awais Law Associates"><a class="m-cta-wa" href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20Need%20a%20Lahore%20Lawyer%20Fast%3F%20Get%20In%20Touch%20Now%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener">WhatsApp Us</a><a class="m-cta-call" href="tel:+924236285663">Call Now</a></div>
 </body>
 </html>

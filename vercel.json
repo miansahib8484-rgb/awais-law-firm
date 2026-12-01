@@ -14,41 +14,6 @@
       "permanent": true
     },
     {
-      "source": "/index.html",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/practice-areas.html",
-      "destination": "/practice-areas",
-      "permanent": true
-    },
-    {
-      "source": "/aboutus.html",
-      "destination": "/aboutus",
-      "permanent": true
-    },
-    {
-      "source": "/contact.html",
-      "destination": "/contact",
-      "permanent": true
-    },
-    {
-      "source": "/blog.html",
-      "destination": "/blog",
-      "permanent": true
-    },
-    {
-      "source": "/blog-admin.html",
-      "destination": "/blog",
-      "permanent": true
-    },
-    {
-      "source": "/5-legal-mistakes-startups-tech-companies-pakistan.html",
-      "destination": "/blog/5-legal-mistakes-startups-tech-companies-pakistan",
-      "permanent": true
-    },
-    {
       "source": "/blog.html",
       "has": [
         {
@@ -119,6 +84,68 @@
       ],
       "destination": "/blog/enforcing-foreign-arbitration-award-pakistan",
       "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/practice-areas.html",
+      "destination": "/practice-areas",
+      "permanent": true
+    },
+    {
+      "source": "/aboutus.html",
+      "destination": "/aboutus",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog-admin.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/5-legal-mistakes-startups-tech-companies-pakistan.html",
+      "destination": "/blog/5-legal-mistakes-startups-tech-companies-pakistan",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000"
+        }
+      ]
     }
   ]
 }

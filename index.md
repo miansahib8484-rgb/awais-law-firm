@@ -17,7 +17,7 @@ Awais Law Associates is a Lahore-based law firm led by Muhammad Awais Ahsan Joiy
 
 ## About the Firm
 
-Founded in 2005, the firm is led by Muhammad Awais Ahsan Joiya, who began his career at Mandviwalla & Zafar Advocates — a leading Pakistani corporate and litigation firm — before serving as Assistant Advocate General, Punjab. The firm has represented institutional clients including Zarai Taraqiati Bank Limited and Soneri Bank Limited. Full profile: [/aboutus](https://www.awaislawassociates.com/aboutus)
+The firm is led by Muhammad Awais Ahsan Joiya, who began his career at Mandviwalla & Zafar Advocates — a leading Pakistani corporate and litigation firm — before serving as Assistant Advocate General, Punjab. The firm has represented institutional clients including Zarai Taraqiati Bank Limited and Soneri Bank Limited. Full profile: [/aboutus](https://www.awaislawassociates.com/aboutus)
 
 ## Contact
 

@@ -17,7 +17,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Article: SECP 2026 compliance rules for company directors">
 <meta property="article:published_time" content="2026-09-05">
-<meta property="article:modified_time" content="2026-09-20">
+<meta property="article:modified_time" content="2026-11-05">
 <meta property="article:section" content="Corporate Law">
 <meta property="article:author" content="https://www.awaislawassociates.com/aboutus">
 <meta name="twitter:card" content="summary_large_image">
@@ -210,9 +210,87 @@ main.article-main{max-width:760px;margin:0 auto;padding:38px 6% 40px;}
 .related-searches.rs-inline{background:none;padding:34px 0 0;}
 @media(max-width:640px){.related-searches{padding:36px 5% 40px;}.related-searches.rs-inline{padding:28px 0 0;}}
 .m-cta{background:var(--accent);color:var(--secondary) !important;padding:12px 32px;border-radius:4px;font-size:1rem !important;font-family:'Poppins',sans-serif !important;font-weight:600 !important;display:inline-flex;align-items:center;gap:8px;}@media(max-width:768px){.nav-btn{display:none;}}
+.footer-bottom .footer-legal{display:block;margin-top:10px;font-size:.78rem;}.footer-bottom .footer-legal a{color:rgba(255,255,255,.62);text-decoration:underline;text-underline-offset:3px;}.footer-bottom .footer-legal a:hover{opacity:1;}
+.article-main .src-list{margin:12px 0 0 20px;}
+.article-main .src-list li{font-size:.88rem;margin-bottom:8px;}
+.article-main .src-list a{color:var(--primary);text-decoration:underline;word-break:break-word;}
+@media(max-width:600px){.footer-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);}.footer-grid>div{min-width:0;}.footer-links li,.footer-links a,.contact-line,.footer-col h3{overflow-wrap:anywhere;}}
+
+/* ---- repeated CTA + mid-article author card + mobile polish ---- */
+.inline-cta{background:var(--accent-dim);border:1px solid var(--accent-border);border-left:4px solid var(--accent);border-radius:10px;padding:18px 20px;margin:30px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.inline-cta p{margin:0;flex:1 1 240px;font-size:.95rem;line-height:1.55;color:#3f322e;}
+.inline-cta p strong{display:block;color:var(--primary);margin-bottom:2px;}
+.inline-cta-btns{display:flex;gap:10px;flex-wrap:wrap;}
+.inline-cta-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:6px;font-size:.88rem;font-weight:600;text-decoration:none;white-space:nowrap;border:1.5px solid transparent;}
+.inline-cta-btn.wa{background:var(--secondary);color:#fff;}
+.inline-cta-btn.call{background:#fff;color:var(--primary);border-color:var(--primary);}
+.article-main .inline-cta-btn,.article-main .inline-cta-btn:hover{border-bottom:1.5px solid transparent;}
+.article-main .inline-cta-btn.call{border-color:var(--primary);}
+.author-card.author-card-mid{margin:34px 0;flex-wrap:wrap;}
+.author-card.author-card-mid .ac-body{flex:1 1 220px;min-width:0;}
+.author-card.author-card-mid .ac-body p{margin:0 0 12px;}
+.author-card.author-card-mid .inline-cta-btn{min-height:44px;}
+details.m-toc{display:none;}
+@media(max-width:900px){
+details.m-toc{display:block;background:var(--cream);border-radius:10px;margin:0 0 22px;}
+details.m-toc summary{cursor:pointer;list-style:none;padding:14px 18px;font-weight:600;font-size:.92rem;color:var(--primary);display:flex;justify-content:space-between;align-items:center;min-height:48px;}
+details.m-toc summary::-webkit-details-marker{display:none;}
+details.m-toc summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--primary);}
+details.m-toc[open] summary::after{content:"\2212";}
+details.m-toc ul{list-style:none;margin:0;padding:0 18px 14px;}
+details.m-toc li a{display:block;padding:10px 0;font-size:.9rem;color:#5a4d48;text-decoration:none;border-bottom:1px dashed rgba(59,46,42,.14);line-height:1.35;}
+}
+@media(max-width:600px){
+.cat-band{padding:28px 22px 24px;}
+.takeaways{padding:20px 18px;}
+.urdu-box{padding:14px 16px;}
+.help-box{padding:20px 18px;}
+.pull-quote{padding:16px 18px;}
+.related-box{padding:18px 16px;}
+.related-box a{padding:12px 0;}
+.author-card{padding:18px 16px;}
+.inline-cta{flex-direction:column;align-items:stretch;padding:18px 16px;}
+.inline-cta p{flex:0 0 auto;}
+.inline-cta-btns{flex-direction:column;}
+.inline-cta-btn{width:100%;}
+.help-cta{width:100%;justify-content:center;min-height:46px;}
+.topics-tags a,.related-searches .rs-tags a{padding-top:9px;padding-bottom:9px;}
+.faq-item{padding:16px 0;}
+}
+.mid-owner-card{display:none;margin:30px 0;}
+@media(max-width:900px){.mid-owner-card{display:block;}.mid-owner-card .sidebar-contact-card{margin:0;}}
+
+/* ---- sticky mobile contact bar, inline CTAs ---- */
+.m-cta-bar{display:none;}
+.inline-cta{background:var(--accent-dim);border:1px solid var(--accent-border);border-left:4px solid var(--accent);border-radius:10px;padding:18px 20px;margin:30px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.inline-cta p{margin:0;flex:1 1 240px;font-size:.95rem;line-height:1.55;color:#3f322e;}
+.inline-cta p strong{display:block;color:var(--primary);margin-bottom:2px;}
+.inline-cta-btns{display:flex;gap:10px;flex-wrap:wrap;}
+.inline-cta-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:6px;font-family:'Poppins',sans-serif;font-size:.88rem;font-weight:600;text-decoration:none;white-space:nowrap;border:1.5px solid transparent;}
+.inline-cta-btn.wa{background:var(--secondary);color:#fff;}
+.inline-cta-btn.call{background:#fff;color:var(--primary);border-color:var(--primary);}
+.cta-strip{padding:34px 8% 6px;}
+.cta-strip .inline-cta{margin:0 auto;max-width:1100px;}
+.mid-owner-card{margin:34px 0;max-width:520px;}
+@media(max-width:768px){
+.m-cta-bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:1000;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#1e1614;border-top:1px solid rgba(255,255,255,.1);box-shadow:0 -6px 20px rgba(0,0,0,.25);}
+.m-cta-bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:8px;font-family:'Poppins',sans-serif;font-size:.86rem;font-weight:600;text-decoration:none;}
+.m-cta-bar .m-cta-wa{background:#25D366;color:#1e1614;}
+.m-cta-bar .m-cta-call{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);}
+.float-wa,.float-call{display:none!important;}
+body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px));}
+.cta-strip{padding:26px 5% 0;}
+.inline-cta{flex-direction:column;align-items:stretch;padding:18px 16px;}
+.inline-cta p{flex:0 0 auto;}
+.inline-cta-btns{flex-direction:column;}
+.inline-cta-btn{width:100%;}
+}
+/* tablet-nav-fix */
+@media(min-width:769px) and (max-width:1000px){header{padding-left:4%;padding-right:4%;gap:18px;}nav ul{gap:16px;}nav ul li a{font-size:.82rem;white-space:nowrap;}.nav-btn{display:none;}.logo-main{font-size:1.3rem;}.logo-sub{font-size:.95rem;}}
+@media(min-width:769px) and (max-width:860px){header{gap:10px;}nav ul{gap:11px;}nav ul li a{font-size:.78rem;}.logo-main{font-size:1.15rem;}.logo-sub{font-size:.85rem;}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Awais Law Associates", "alternateName": "Awais Law Associates Advocates & Consultants", "url": "https://www.awaislawassociates.com/"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SECP's 2026 Rules Every Director Should Know", "description": "SECP introduced new compliance certificates, share digitization, and M&A rules in 2026. Here's what your company needs to do now.", "author": {"@type": "Person", "name": "Muhammad Awais Ahsan Joiya", "url": "https://www.awaislawassociates.com/aboutus"}, "publisher": {"@type": "Organization", "name": "Awais Law Associates"}, "datePublished": "2026-09-05", "dateModified": "2026-09-20", "mainEntityOfPage": "https://www.awaislawassociates.com/blog/secp-2026-compliance-rules-for-directors", "articleSection": "Corporate & Commercial"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SECP's 2026 Rules Every Director Should Know", "description": "SECP introduced new compliance certificates, share digitization, and M&A rules in 2026. Here's what your company needs to do now.", "author": {"@type": "Person", "name": "Muhammad Awais Ahsan Joiya", "url": "https://www.awaislawassociates.com/aboutus"}, "publisher": {"@type": "Organization", "name": "Awais Law Associates", "logo": {"@type": "ImageObject", "url": "https://www.awaislawassociates.com/favicon-512.png"}}, "datePublished": "2026-09-05", "dateModified": "2026-11-05", "mainEntityOfPage": "https://www.awaislawassociates.com/blog/secp-2026-compliance-rules-for-directors", "articleSection": "Corporate & Commercial", "image": "https://www.awaislawassociates.com/og/blog-secp-2026.jpg"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the SECP Certificate of Statutory Compliance?", "acceptedAnswer": {"@type": "Answer", "text": "Introduced under SRO 875 of 2026, it is a formal certificate confirming that a company has met its statutory obligations under the Companies Act 2017 &mdash; giving directors documented proof of compliance rather than relying on assumption."}}, {"@type": "Question", "name": "Do all companies need to digitize their share certificates?", "acceptedAnswer": {"@type": "Answer", "text": "Under SRO 328 of 2026, companies still holding physical share certificates are required to convert them into digital form, reducing the risk of loss, forgery, and record-keeping disputes."}}, {"@type": "Question", "name": "How does the 2026 beneficial ownership rule affect a merger or acquisition?", "acceptedAnswer": {"@type": "Answer", "text": "SRO 669 of 2026 requires clearer verification of who actually owns a company during M&amp;A transactions, meaning due diligence can no longer rely on surface-level ownership documents alone."}}]}</script>
 <script type="application/ld+json">
 {
@@ -247,7 +325,7 @@ main.article-main{max-width:760px;margin:0 auto;padding:38px 6% 40px;}
       <li><a href="/contact">Contact Us</a></li>
     </ul>
   </nav>
-  <a href="https://wa.me/923211111262?text=Thank%20you%20for%20contacting%20Awais%20Law%20Associates.%0A%0AYour%20message%20has%20been%20received.%20Our%20office%20reviews%20inquiries%20and%20usually%20responds%20within%206–10%20hours.%20If%20your%20matter%20relates%20to%20any%20documents%20or%20legal%20papers,%20you%20may%20share%20them%20here%20for%20preliminary%20review.%0A%0AKindly%20also%20mention%20your%20city%20and%20provide%20a%20brief%20description%20of%20the%20legal%20issue%20so%20that%20we%20may%20understand%20the%20matter%20properly.%0A%0AWe%20will%20revert%20to%20you%20as%20soon%20as%20possible." target="_blank" class="nav-btn">
+  <a href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20SECP%27s%202026%20Rules%20Every%20Director%20Should%20Know%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener" class="nav-btn">
     <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     Consult Now
   </a>
@@ -262,12 +340,12 @@ main.article-main{max-width:760px;margin:0 auto;padding:38px 6% 40px;}
   <a href="/aboutus" onclick="document.getElementById('mobileMenu').classList.remove('open')">About The Firm</a>
   <a href="/blog" onclick="document.getElementById('mobileMenu').classList.remove('open')">Legal Insights</a>
   <a href="/contact" onclick="document.getElementById('mobileMenu').classList.remove('open')">Contact Us</a>
-  <a href="https://wa.me/923211111262?text=Thank%20you%20for%20contacting%20Awais%20Law%20Associates.%0A%0AYour%20message%20has%20been%20received.%20Our%20office%20reviews%20inquiries%20and%20usually%20responds%20within%206–10%20hours.%20If%20your%20matter%20relates%20to%20any%20documents%20or%20legal%20papers,%20you%20may%20share%20them%20here%20for%20preliminary%20review.%0A%0AKindly%20also%20mention%20your%20city%20and%20provide%20a%20brief%20description%20of%20the%20legal%20issue%20so%20that%20we%20may%20understand%20the%20matter%20properly.%0A%0AWe%20will%20revert%20to%20you%20as%20soon%20as%20possible." target="_blank" class="m-cta" onclick="document.getElementById('mobileMenu').classList.remove('open')">
+  <a href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20SECP%27s%202026%20Rules%20Every%20Director%20Should%20Know%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener" class="m-cta" onclick="document.getElementById('mobileMenu').classList.remove('open')">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     Consult Now
   </a>
 </div>
-<a class="float-wa" href="https://wa.me/923211111262?text=Thank%20you%20for%20contacting%20Awais%20Law%20Associates.%0A%0AYour%20message%20has%20been%20received.%20Our%20office%20reviews%20inquiries%20and%20usually%20responds%20within%206–10%20hours.%20If%20your%20matter%20relates%20to%20any%20documents%20or%20legal%20papers,%20you%20may%20share%20them%20here%20for%20preliminary%20review.%0A%0AKindly%20also%20mention%20your%20city%20and%20provide%20a%20brief%20description%20of%20the%20legal%20issue%20so%20that%20we%20may%20understand%20the%20matter%20properly.%0A%0AWe%20will%20revert%20to%20you%20as%20soon%20as%20possible." target="_blank" aria-label="Chat on WhatsApp">
+<a class="float-wa" href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20SECP%27s%202026%20Rules%20Every%20Director%20Should%20Know%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   <span class="float-label">Chat on WhatsApp</span>
 </a>
@@ -278,15 +356,17 @@ main.article-main{max-width:760px;margin:0 auto;padding:38px 6% 40px;}
 <div class="cat-band cat-band-corp">
 <span class="article-category">Corporate &amp; Commercial</span>
 <h1>SECP's 2026 Rules Every Director Should Know</h1>
-<div class="article-meta-row"><span>&#9998; By Muhammad Awais Ahsan Joiya</span><span>&#128197; September 5, 2026</span><span>&#9200; 6 min read</span><span>&#9989; Reviewed: September 2026</span></div>
+<div class="article-meta-row"><span>&#9998; By Muhammad Awais Ahsan Joiya</span><span>&#128197; September 5, 2026</span><span>&#9200; 4 min read</span><span>&#9989; Reviewed: September 2026</span></div>
 </div></div></div>
-<div class="article-layout"><div class="article-main-col"><main class="article-main">
+<div class="article-layout"><div class="article-main-col"><main class="article-main"><details class="m-toc"><summary>On this page</summary><ul><li><a href="#key-takeaways">Key Takeaways</a></li><li><a href="#why-secp-keeps-tightening-the-rules">Why SECP Keeps Tightening the Rules</a></li><li><a href="#the-three-changes-that-actually-matter">The Three Changes That Actually Matter</a></li><li><a href="#what-happens-if-you-ignore-these-changes">What Happens If You Ignore These Changes</a></li><li><a href="#what-you-should-actually-do-this-quarter">What You Should Actually Do This Quarter</a></li><li><a href="#common-mistakes-directors-make">Common Mistakes Directors Make</a></li><li><a href="#official-sources">Official Sources</a></li></ul></details>
+
 
 <div class="takeaways"><h2 id="key-takeaways">Key Takeaways</h2><ul>
 <li>SECP now issues a formal Certificate of Statutory Compliance (SRO 875 of 2026) confirming a company has met its Companies Act obligations.</li>
 <li>Physical share certificates must now be converted to digital form (SRO 328 of 2026).</li>
 <li>M&amp;A transactions require clearer beneficial ownership verification (SRO 669 of 2026), raising the due diligence bar.</li>
 </ul></div>
+<div class="inline-cta"><p><strong>Need advice on this matter?</strong>Message us for a confidential first review of your situation.</p><div class="inline-cta-btns"><a class="inline-cta-btn wa" href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20SECP%27s%202026%20Rules%20Every%20Director%20Should%20Know%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener">WhatsApp Us</a><a class="inline-cta-btn call" href="tel:+924236285663">Call Now</a></div></div>
 <p>Here's an uncomfortable truth for a lot of company directors in Pakistan: you can be doing everything you think is right, and still be sitting on a compliance gap that could land you personally liable &mdash; not because you're careless, but because the rules changed and nobody told you. That's exactly what happened through a string of <a href="https://www.secp.gov.pk/" target="_blank" rel="noopener">SECP</a> regulatory updates in 2026. None arrived with much fanfare; all of them affect how boards, directors, and company secretaries need to operate right now.</p>
 <h2 id="why-secp-keeps-tightening-the-rules">Why SECP Keeps Tightening the Rules</h2>
 <p>Since the Companies Act 2017 came into force, the Securities and Exchange Commission of Pakistan has been steadily closing gaps that let companies operate with loose, undocumented governance &mdash; informal board decisions, paper share certificates nobody could easily verify, and murky ownership structures that became a major source of disputes, fraud, and drawn-out litigation. The 2026 changes push into three specific areas: proving compliance formally, digitizing share ownership, and verifying who actually owns a company during M&amp;A activity.</p>
@@ -298,6 +378,17 @@ main.article-main{max-width:760px;margin:0 auto;padding:38px 6% 40px;}
 <h3>3. Beneficial Ownership Verification in M&amp;A (SRO 669 of 2026)</h3>
 <p>SECP now requires clearer verification of beneficial ownership during merger and acquisition transactions. Due diligence just got more demanding &mdash; a clean transaction can no longer rely on surface-level ownership documents, since regulators want to know who is actually behind the company, not just whose name is on the certificate.</p>
 <div class="pull-quote">&ldquo;The cost of checking your position today is small. The cost of finding out you were behind, during an SECP inquiry or a failed deal, is not.&rdquo;</div>
+<div class="mid-owner-card"><div class="sidebar-contact-card">
+    <img src="/founder-awais-joiya.jpg" alt="Muhammad Awais Ahsan Joiya, Advocate High Court" class="sidebar-avatar" width="607" height="510" loading="lazy" decoding="async">
+    <h3>Muhammad Awais Ahsan Joiya</h3>
+    <span class="cred">Advocate High Court &middot; Former AAG Punjab</span>
+    <p class="pitch">Have a question about your situation? Send us the details on WhatsApp for a confidential review.</p>
+    <div class="sidebar-btn-row">
+      <a href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20SECP%27s%202026%20Rules%20Every%20Director%20Should%20Know%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener" class="sidebar-btn-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>WhatsApp</a>
+      <a href="tel:+924236285663" class="sidebar-btn-call" aria-label="Call Now"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
+    </div>
+    <div class="sidebar-response"><span class="dot"></span>Usually responds within 6&ndash;10 hours</div>
+  </div></div>
 <h2 id="what-happens-if-you-ignore-these-changes">What Happens If You Ignore These Changes</h2>
 <p>Directors who assume "we've always done it this way," without checking the new compliance certificate requirement, risk falling short in an SECP inquiry &mdash; the same kind of gap discussed in our earlier piece on directors' liabilities under the Companies Act 2017. Companies that delay share digitization risk ownership disputes precisely when it matters most, during a sale, an inheritance transfer, or a shareholder disagreement. And in M&amp;A deals, skipping thorough beneficial ownership verification risks personally inheriting liabilities tied to a company structure never fully understood in the first place.</p>
 <h2 id="what-you-should-actually-do-this-quarter">What You Should Actually Do This Quarter</h2>
@@ -308,7 +399,8 @@ main.article-main{max-width:760px;margin:0 auto;padding:38px 6% 40px;}
 <li><strong>Document board decisions properly, going forward</strong> &mdash; informal, undocumented decision-making is the biggest exposure point for directors.</li>
 <li><strong>Get a corporate governance review from someone who actively tracks SECP's regulatory changes</strong>, since these SROs don't always get wide media coverage.</li>
 </ul>
-<div style="background:var(--accent-dim);border-radius:6px;padding:16px 22px;margin:30px 0;font-size:.92rem;">Have a question about this? <a href="https://wa.me/923211111262?text=Thank%20you%20for%20contacting%20Awais%20Law%20Associates.%0A%0AYour%20message%20has%20been%20received.%20Our%20office%20reviews%20inquiries%20and%20usually%20responds%20within%206%E2%80%9310%20hours.%20If%20your%20matter%20relates%20to%20any%20documents%20or%20legal%20papers,%20you%20may%20share%20them%20here%20for%20preliminary%20review.%0A%0AKindly%20also%20mention%20your%20city%20and%20provide%20a%20brief%20description%20of%20the%20legal%20issue%20so%20that%20we%20may%20understand%20the%20matter%20properly.%0A%0AWe%20will%20revert%20to%20you%20as%20soon%20as%20possible." target="_blank" style="color:var(--primary);font-weight:600;text-decoration:underline;">Chat with us on WhatsApp &rarr;</a></div>
+<div style="background:var(--accent-dim);border-radius:6px;padding:16px 22px;margin:30px 0;font-size:.92rem;">Have a question about this? <a href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20SECP%27s%202026%20Rules%20Every%20Director%20Should%20Know%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener" style="color:var(--primary);font-weight:600;text-decoration:underline;">Chat with us on WhatsApp &rarr;</a></div>
+<div class="inline-cta"><p><strong>Want this applied to your case?</strong>Send us your documents and a short timeline on WhatsApp.</p><div class="inline-cta-btns"><a class="inline-cta-btn wa" href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20SECP%27s%202026%20Rules%20Every%20Director%20Should%20Know%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener">WhatsApp Us</a><a class="inline-cta-btn call" href="tel:+924236285663">Call Now</a></div></div>
 <h2 id="common-mistakes-directors-make">Common Mistakes Directors Make</h2>
 <ul>
 <li>Treating compliance as a once-a-year filing exercise instead of an ongoing responsibility.</li>
@@ -323,12 +415,13 @@ main.article-main{max-width:760px;margin:0 auto;padding:38px 6% 40px;}
 <div class="topics-tags">
 <a href="/practice-areas/corporate-commercial">SECP Compliance 2026</a><a href="/practice-areas/corporate-commercial">Companies Act 2017 Update</a><a href="/practice-areas/corporate-commercial">Director Liability Pakistan</a><a href="/practice-areas/corporate-commercial">SECP Share Digitization</a><a href="/practice-areas/corporate-commercial">Beneficial Ownership SECP</a><a href="/practice-areas/corporate-commercial">Corporate Governance Lawyer Lahore</a><a href="/practice-areas/corporate-commercial">SECP SRO 2026</a><a href="/practice-areas/corporate-commercial">Company Law Compliance Pakistan</a><a href="/practice-areas">Due Diligence Legal Review</a><a href="/practice-areas/corporate-commercial">SECP Compliance Advisory</a>
 <a href="/practice-areas/corporate-commercial">SECP Certificate of Statutory Compliance</a><a href="/practice-areas">Share Digitization Lawyer Pakistan</a><a href="/practice-areas">M&A Due Diligence Lawyer Lahore</a><a href="/practice-areas/corporate-commercial">Board Governance Advisory</a><a href="/practice-areas/corporate-commercial">SECP Inquiry Defence Lawyer</a><a href="/practice-areas/corporate-commercial">Companies Act Compliance Lawyer</a><a href="/practice-areas/corporate-commercial">Corporate Compliance Audit Lawyer</a><a href="/practice-areas/corporate-commercial">Corporate Compliance Lawyer Lahore</a><a href="/practice-areas/corporate-commercial">Shareholders Agreement Drafting</a><a href="/practice-areas/corporate-commercial">Business Registration Lawyer Lahore</a><a href="/practice-areas/corporate-commercial">How to Register a Company in Pakistan</a><a href="/practice-areas/corporate-commercial">SECP Annual Filing Lawyer</a><a href="/practice-areas/corporate-commercial">Company Incorporation Lawyer Lahore</a><a href="/practice-areas/corporate-commercial">Partnership Deed Registration Lawyer</a><a href="/practice-areas">Sole Proprietorship Legal Advisor</a><a href="/practice-areas/corporate-commercial">Corporate Secretarial Services Lahore</a><a href="/practice-areas">Annual Return Filing Lawyer</a><a href="/practice-areas/corporate-commercial">Company Winding Up Lawyer Lahore</a></div>
-<div class="help-box"><h2 id="how-awais-law-associates-can-help">How Awais Law Associates Can Help</h2><p>Our team advises boards and companies on statutory compliance certification, share digitization, and beneficial ownership verification in M&amp;A transactions under the SECP's 2026 SROs. As a corporate governance lawyer in Lahore, we welcome a confidential consultation before an inquiry or transaction exposes a gap.</p><a class="help-cta" href="https://wa.me/923211111262?text=Thank%20you%20for%20contacting%20Awais%20Law%20Associates.%0A%0AYour%20message%20has%20been%20received.%20Our%20office%20reviews%20inquiries%20and%20usually%20responds%20within%206%E2%80%9310%20hours.%20If%20your%20matter%20relates%20to%20any%20documents%20or%20legal%20papers,%20you%20may%20share%20them%20here%20for%20preliminary%20review.%0A%0AKindly%20also%20mention%20your%20city%20and%20provide%20a%20brief%20description%20of%20the%20legal%20issue%20so%20that%20we%20may%20understand%20the%20matter%20properly.%0A%0AWe%20will%20revert%20to%20you%20as%20soon%20as%20possible." target="_blank">Request a Consultation</a></div>
+<div class="help-box"><h2 id="how-awais-law-associates-can-help">How Awais Law Associates Can Help</h2><p>Our team advises boards and companies on statutory compliance certification, share digitization, and beneficial ownership verification in M&amp;A transactions under the SECP's 2026 SROs. As a corporate governance lawyer in Lahore, we welcome a confidential consultation before an inquiry or transaction exposes a gap.</p><a class="help-cta" href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20SECP%27s%202026%20Rules%20Every%20Director%20Should%20Know%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener">Request a Consultation</a></div>
 
 <h2>Frequently Asked Questions</h2>
 <div class="faq-item"><h3>What is the SECP Certificate of Statutory Compliance?</h3><p>Introduced under SRO 875 of 2026, it is a formal certificate confirming that a company has met its statutory obligations under the Companies Act 2017 &mdash; giving directors documented proof of compliance rather than relying on assumption.</p></div>
 <div class="faq-item"><h3>Do all companies need to digitize their share certificates?</h3><p>Under SRO 328 of 2026, companies still holding physical share certificates are required to convert them into digital form, reducing the risk of loss, forgery, and record-keeping disputes.</p></div>
 <div class="faq-item"><h3>How does the 2026 beneficial ownership rule affect a merger or acquisition?</h3><p>SRO 669 of 2026 requires clearer verification of who actually owns a company during M&amp;A transactions, meaning due diligence can no longer rely on surface-level ownership documents alone.</p></div>
+<h2 id="official-sources">Official Sources</h2><p>Statutes, rules and regulators mentioned in this article can be checked on the official portals below.</p><ul class="src-list"><li><a href="https://www.secp.gov.pk/" target="_blank" rel="noopener">Securities and Exchange Commission of Pakistan (SECP)</a></li><li><a href="https://pakistancode.gov.pk/" target="_blank" rel="noopener">Pakistan Code: official text of federal statutes</a></li></ul>
 <div class="related-box"><h2>Related Reading</h2><a href="/practice-areas/company-registration-lawyer-pakistan">Company Registration Lawyer in Pakistan: SECP Filing Help &rarr;</a><a href="/practice-areas#corporate">Corporate &amp; Commercial services at Awais Law Associates &rarr;</a><a href="/blog/directors-liabilities-companies-act-2017">Directors' Liabilities Under the Companies Act 2017 &rarr;</a><a href="/blog">&larr; Back to all Legal Insights</a></div>
 <div class="author-card"><div class="author-avatar">AJ</div><div><h3>Muhammad Awais Ahsan Joiya</h3><p>Advocate High Court &middot; Former Assistant Advocate General, Punjab &middot; <a href="/aboutus">Read full profile &rarr;</a></p></div></div>
 <section class="related-searches rs-inline" aria-labelledby="related-searches-h">
@@ -342,14 +435,14 @@ main.article-main{max-width:760px;margin:0 auto;padding:38px 6% 40px;}
     <span class="cred">Advocate High Court &middot; Former AAG Punjab</span>
     <p class="pitch">Have a question about your situation? Send us the details on WhatsApp for a confidential review.</p>
     <div class="sidebar-btn-row">
-      <a href="https://wa.me/923211111262?text=Thank%20you%20for%20contacting%20Awais%20Law%20Associates.%0A%0AYour%20message%20has%20been%20received.%20Our%20office%20reviews%20inquiries%20and%20usually%20responds%20within%206%E2%80%9310%20hours.%20If%20your%20matter%20relates%20to%20any%20documents%20or%20legal%20papers,%20you%20may%20share%20them%20here%20for%20preliminary%20review.%0A%0AKindly%20also%20mention%20your%20city%20and%20provide%20a%20brief%20description%20of%20the%20legal%20issue%20so%20that%20we%20may%20understand%20the%20matter%20properly.%0A%0AWe%20will%20revert%20to%20you%20as%20soon%20as%20possible." target="_blank" class="sidebar-btn-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>WhatsApp</a>
+      <a href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20SECP%27s%202026%20Rules%20Every%20Director%20Should%20Know%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener" class="sidebar-btn-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>WhatsApp</a>
       <a href="tel:+924236285663" class="sidebar-btn-call" aria-label="Call Now"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
     </div>
     <div class="sidebar-response"><span class="dot"></span>Usually responds within 6&ndash;10 hours</div>
   </div>
   <div class="sidebar-toc">
     <h4>On This Page</h4>
-    <ul><li><a href="#key-takeaways">Key Takeaways</a></li><li><a href="#why-secp-keeps-tightening-the-rules">Why SECP Keeps Tightening the Rules</a></li><li><a href="#the-three-changes-that-actually-matter">The Three Changes That Actually Matter</a></li><li><a href="#what-happens-if-you-ignore-these-changes">What Happens If You Ignore These Changes</a></li><li><a href="#what-you-should-actually-do-this-quarter">What You Should Actually Do This Quarter</a></li><li><a href="#common-mistakes-directors-make">Common Mistakes Directors Make</a></li></ul>
+    <ul><li><a href="#key-takeaways">Key Takeaways</a></li><li><a href="#why-secp-keeps-tightening-the-rules">Why SECP Keeps Tightening the Rules</a></li><li><a href="#the-three-changes-that-actually-matter">The Three Changes That Actually Matter</a></li><li><a href="#what-happens-if-you-ignore-these-changes">What Happens If You Ignore These Changes</a></li><li><a href="#what-you-should-actually-do-this-quarter">What You Should Actually Do This Quarter</a></li><li><a href="#common-mistakes-directors-make">Common Mistakes Directors Make</a></li><li><a href="#official-sources">Official Sources</a></li></ul>
   </div>
   <div class="sidebar-practice-card">
     <span class="sp-tag">Corporate & Commercial</span>
@@ -402,17 +495,18 @@ main.article-main{max-width:760px;margin:0 auto;padding:38px 6% 40px;}
     <div class="footer-col">
       <h3>Contact Info</h3>
       <p class="contact-line"><strong style="color:rgba(255,255,255,.7)">Address:</strong><br/>Suite No. 5, First Floor, Taj Arcade Opposite Services Hospital, 73 Jail Road Lahore, Pakistan</p>
-      <p class="contact-line"><strong style="color:rgba(255,255,255,.7)">WhatsApp:</strong> <a href="https://wa.me/923211111262?text=Thank%20you%20for%20contacting%20Awais%20Law%20Associates.%0A%0AYour%20message%20has%20been%20received.%20Our%20office%20reviews%20inquiries%20and%20usually%20responds%20within%206–10%20hours.%20If%20your%20matter%20relates%20to%20any%20documents%20or%20legal%20papers,%20you%20may%20share%20them%20here%20for%20preliminary%20review.%0A%0AKindly%20also%20mention%20your%20city%20and%20provide%20a%20brief%20description%20of%20the%20legal%20issue%20so%20that%20we%20may%20understand%20the%20matter%20properly.%0A%0AWe%20will%20revert%20to%20you%20as%20soon%20as%20possible." target="_blank">0321-1111262</a></p>
+      <p class="contact-line"><strong style="color:rgba(255,255,255,.7)">WhatsApp:</strong> <a href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20SECP%27s%202026%20Rules%20Every%20Director%20Should%20Know%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener">0321-1111262</a></p>
       <p class="contact-line"><strong style="color:rgba(255,255,255,.7)">Cell:</strong> <a href="tel:03211111262">0321-1111262</a></p>
       <p class="contact-line"><strong style="color:rgba(255,255,255,.7)">Tel:</strong> <a href="tel:04236285663">042-36285663</a></p>
       <p class="contact-line"><strong style="color:rgba(255,255,255,.7)">Email:</strong> <a href="mailto:aajoiya@gmail.com">aajoiya@gmail.com</a></p>
       <p class="contact-line"><strong style="color:rgba(255,255,255,.7)">Google:</strong> <a href="https://share.google/Tw3MmnYmGkmwF5Td5" target="_blank" rel="noopener">Awais Law Associates Advocates &amp; Consultants on Google</a></p>
     </div>
   </div>
-  <div class="footer-bottom">&copy; 2026 Awais Law Associates &nbsp;&middot;&nbsp; Legal Excellence Since 2005</div>
+  <div class="footer-bottom">&copy; 2026 Awais Law Associates &nbsp;&middot;&nbsp; Advocates &amp; Consultants, Lahore<span class="footer-legal"><a href="/privacy-policy">Privacy Policy</a> &middot; <a href="/disclaimer">Disclaimer</a> &middot; <a href="/terms">Terms of Use</a></span></div>
 </footer>
 <script>
 document.addEventListener('keydown',function(e){if(e.key==='Escape')document.getElementById('mobileMenu').classList.remove('open');});
 </script>
+<div class="m-cta-bar" role="complementary" aria-label="Contact Awais Law Associates"><a class="m-cta-wa" href="https://wa.me/923211111262?text=Hello%20Awais%20Law%20Associates%2C%20I%20found%20your%20website%20and%20would%20like%20a%20confidential%20consultation%20about%20a%20legal%20matter.%0A%0APage%3A%20SECP%27s%202026%20Rules%20Every%20Director%20Should%20Know%0ACity%3A%20%0ABrief%20issue%3A%20" target="_blank" rel="noopener">WhatsApp Us</a><a class="m-cta-call" href="tel:+924236285663">Call Now</a></div>
 </body>
 </html>
